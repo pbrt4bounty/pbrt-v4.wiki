@@ -1,6 +1,6 @@
 Welcome to my pbrt-v4 fork and Blender integration wiki!
 
-Why an integration in Blender..??
+### Why an integration in Blender..??
 
 Because Blender is a great open-source project, that allows people to learn about developing complex software applications. The purpose of this integration is to make it easier to create scenes, define materials, and render them easily with pbrt. Although there is no defined roadmap, this is a list of the things I would like to implement and their current status.
 
@@ -50,6 +50,14 @@ Translate and implementing the pbrt materials using nodes is not a easy task. Bu
   - [x] Checkerboard(color & float)
   - [x] Bilerp(color & float)
 
+### Lights:
+Blender native light types supported. Some ones are translated to the PBRT-v4 types
+
+  - [x] Point
+  - [x] Sun (as constant or Textured)
+  - [x] Spot
+  - [x] Area ( all shapes with the ability to use an image file)
+
 ### Cameras
 
   - [x] Perspective
@@ -62,7 +70,7 @@ Translate and implementing the pbrt materials using nodes is not a easy task. Bu
   - [x] Cloud Grid
   - [x] NanoVDB
   - [x] Uniform Grid
-  - [x] Blender native Smoke simulations( I need manage .vdb Blender cache files to .nvdb)
+  - [ ] Blender native Smoke simulations( I need manage .vdb Blender cache files to .nvdb)
 
 ### General
 
@@ -75,7 +83,7 @@ Translate and implementing the pbrt materials using nodes is not a easy task. Bu
 
 ### Others
 
-  - [x] Manage to compile using LLVM & Clang 14 under Windows 10 (not GPU..)
-  - [x] Build as .dll to embed into other applications.
-  - [x] Create a c++ API(low priority..)
+  - [ ] Manage to compile using LLVM & Clang 14 under Windows 10 (not GPU..)
+  - [ ] Build as .dll to embed into other applications.
+  - [ ] Create a c++ API(low priority..)
 
