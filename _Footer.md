@@ -1,0 +1,1 @@
+Created by Pedro A. aka 'povmaniac', as continuation of TheBounty Renderer personal project.
