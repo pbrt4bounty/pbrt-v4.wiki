@@ -1,4 +1,4 @@
-## pbrt-v4 for Blender state.
+## Blender implementation, current state.
 
 ### Why an integration in Blender..??
 
