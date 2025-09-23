@@ -1,6 +1,6 @@
 ## Some examples of scenes exported and rendered with the plugin
 
-### Hair with Geometry Nodes.
+### Hair with Geometry Nodes. Scene by [Manuel D'Onofrio](https://manueldx.gumroad.com/l/rtiba?layout=profile&recommended_by=library)
 ![hair_nodes](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/Geometry_Nodes_Hair.png)
 
 ### A very old scene created with Blender 2.80 rendered into Blender 5.0 alpha ( author: Sembei)
