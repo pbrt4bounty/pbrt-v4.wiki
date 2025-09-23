@@ -1,10 +1,5 @@
 ## Blender implementation, current state.
 
-### Why an integration in Blender..??
-
-Because Blender is a great free and open-source project. The purpose of this integration is to make it easier to create scenes, define materials, and render them easily with pbrt. Although there is no defined roadmap, this is a list of the things I would like to implement and their current status.
-I follow Blender development closely, so this integration is compatible with the latest version of Blender and also nightly builds.
-
 ### Geometry:
 
 Geometric objects are exported in the compact and efficient binary PLY format.
