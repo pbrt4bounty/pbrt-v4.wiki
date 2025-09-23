@@ -1,4 +1,4 @@
-## Blender implementation, current state.
+## Plugin implementation, current state.
 
 ### Geometry:
 
