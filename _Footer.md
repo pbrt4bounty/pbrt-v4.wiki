@@ -1,1 +1,1 @@
-Created by Pedro A. aka 'povmaniac', as continuation of TheBounty Renderer project(a forked from the ancient YafaRay render engine).
+Created by Pedro A. aka 'povmaniac', as continuation of TheBounty Renderer project(a fork from the ancient YafaRay render engine).
