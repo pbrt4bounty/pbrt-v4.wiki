@@ -22,7 +22,7 @@ All PBRT materials are currently supported.
 
 Translate and implementing the pbrt materials using nodes is not a easy task. But anyway is work in progress..
 
-  - [x] Conductor.
+  - [x] [Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#conductor)
   - [x] Coatted Conductor.
   - [x] Diffuse.
   - [x] Coated Diffuse.
