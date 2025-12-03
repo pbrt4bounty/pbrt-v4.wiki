@@ -5,3 +5,19 @@
 ### Coated Conductor
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png)
+
+Shader code:
+``` lua
+MakeNamedMaterial "outball"
+	"string type" "coatedconductor"
+	"integer maxdepth" [ 10 ]
+	"integer nsamples" [ 1 ]
+	"float thickness" [0.0001]
+	"bool remaproughness" [ false ]
+	"float interface.roughness" [0.05]
+	"rgb albedo" [ 0.603831 0.603837 0.603843 ]
+	"float conductor.roughness" [0.05]
+	"spectrum conductor.eta" [ "metal-Ag-eta" ]
+	"spectrum conductor.k" [ "metal-Ag-k" ]
+	"float g" [0.0]
+```
