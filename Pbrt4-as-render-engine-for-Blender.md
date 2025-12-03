@@ -14,7 +14,7 @@ Geometric objects are exported in the compact and efficient binary PLY format.
   - [x] Binary hair files directly to pbrt(Cem Yuksel .hair format).
   - [x] Native Blender hair to .pbrt format to use in GPU mode or also to binary .hair to use with CPU mode.
   - [x] Point Clouds (as instantiated object. w.i.p).
-  - [ ] Blender geometry nodes.
+  - [x] Blender geometry nodes. In some cases, we need to add a 'Realize Instances' node.
 
 ### Materials:
 
