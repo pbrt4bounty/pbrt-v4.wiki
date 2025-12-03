@@ -2,6 +2,15 @@
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
 
+Shader code:
+```lua
+MakeNamedMaterial "outball"
+	"string type" "conductor"
+	"rgb reflectance" [ 0.603843 0.603837 0.603831 ]
+	"bool remaproughness" [ false ]
+	"float roughness" [0.05]
+```
+
 ### Coated Conductor
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png)
