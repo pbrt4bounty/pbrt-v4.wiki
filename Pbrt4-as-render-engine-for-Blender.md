@@ -2,14 +2,14 @@
 
 ### Geometry:
 
-Geometric objects are exported in the compact and efficient binary PLY format.
+Geometric objects are exported in the compacted and efficient binary PLY format.
 
   - [x] Meshes.
   - [x] Mesh Lights.
   - [x] Extruded Curves ( as polygon mesh..).
-  - [x] MetaBalls ( as polygon mesh..).
+  - [x] Meta Balls ( as polygon mesh..).
   - [x] Instances.
-  - [x] Proxys ( as instances..).
+  - [x] Proxy's ( as instances..).
   - [x] Particle systems( as instantiated objects).
   - [x] Binary hair files directly to pbrt(Cem Yuksel .hair format).
   - [x] Native Blender hair to .pbrt format to use in GPU mode or also to binary .hair to use with CPU mode.
@@ -23,12 +23,12 @@ All PBRT materials are currently supported.
 Translate and implementing the pbrt materials using nodes is not a easy task. But anyway is work in progress..
 
   - [x] [Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#conductor)
-  - [x] Coatted Conductor.
+  - [x] [Coated Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#coated-conductor)
   - [x] Diffuse.
   - [x] Coated Diffuse.
   - [x] Subsurface.
   - [x] Dielectric.
-  - [x] ThinDielectric.
+  - [x] Thin Dielectric.
   - [x] Hair.
   - [x] Measured.
   - [x] Mix.
