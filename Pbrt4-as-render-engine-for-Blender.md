@@ -20,12 +20,12 @@ Geometric objects are exported in the compacted and efficient binary PLY format.
 
 All PBRT materials are currently supported.
 
-Translate and implementing the pbrt materials using nodes is not a easy task. But anyway is work in progress..
+Translate and implementing the material system using nodes is not a easy task. But anyway, it's a work in progress..
 
+  - [x] [Diffuse](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#diffuse)
+  - [x] Coated Diffuse.
   - [x] [Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#conductor)
   - [x] [Coated Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#coated-conductor)
-  - [x] Diffuse.
-  - [x] Coated Diffuse.
   - [x] Subsurface.
   - [x] Dielectric.
   - [x] Thin Dielectric.
