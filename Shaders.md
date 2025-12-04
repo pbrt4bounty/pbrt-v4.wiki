@@ -1,3 +1,14 @@
+### Diffuse
+
+![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png)
+
+Shader code:
+```lua
+MakeNamedMaterial "outball"
+	"string type" "diffuse"
+	"rgb reflectance" [ 0.8 0.8 0.8 ]
+```
+
 ### Conductor
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
