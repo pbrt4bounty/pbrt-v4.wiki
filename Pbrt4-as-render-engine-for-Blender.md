@@ -39,13 +39,13 @@ Translate and implementing the material system using nodes is not a easy task. B
 
   - [x] Image
   - [x] Marble
-  - [x] Dots(color & float)
+  - [x] Dots
   - [x] Wrinkled
   - [x] Windy
   - [x] Fbm
-  - [x] Mix(color & float)
-  - [x] Checkerboard(color & float)
-  - [x] Bilerp(color & float)
+  - [x] Mix
+  - [x] Checkerboard
+  - [x] Bilerp
 
 ### Lights:
 Blender native light types supported. Some ones are translated to the PBRT-v4 types
@@ -53,7 +53,7 @@ Blender native light types supported. Some ones are translated to the PBRT-v4 ty
   - [x] Point
   - [x] Sun (as Constant or Textured)
   - [x] Spot
-  - [x] Area ( all shapes with the ability to use an image file)
+  - [x] Area (all shapes with the ability to use an image file)
 
 ### Cameras
 
@@ -65,18 +65,18 @@ Blender native light types supported. Some ones are translated to the PBRT-v4 ty
 ### Volumes
 
   - [x] Cloud Grid
-  - [x] NanoVDB
+  - [x] Nano VDB
   - [x] Uniform Grid
   - [ ] Blender native Smoke simulations( I need manage .vdb Blender cache files to .nvdb)
 
 ### General
 
-  - [x] Multi-material per object(spliting geometry per-material index)
+  - [x] Multi-material per object(splitting geometry per-material index)
   - [x] Texture 'alpha' ( like as 'sprite' concept.)
-  - [x] MotionBlur
+  - [x] Motion Blur
   - [x] Animation
   - [x] Material Preview( even Hair shape type)
-  - [x] PlyMesh Displacement(with texture)
+  - [x] Ply Mesh Displacement(with texture)
 
 ### Others
 
