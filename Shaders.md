@@ -1,3 +1,6 @@
+#### Credits:
+The scene used here is a modified version of the original 'Automotive paint shader' for Cycles in [blendswap](https://blendswap.com/blend/31555)
+
 ### Diffuse
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png)
