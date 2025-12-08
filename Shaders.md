@@ -19,7 +19,7 @@ MakeNamedMaterial "outball"
 	"string type" "conductor"
 	"rgb reflectance" [ 0.603843 0.603837 0.603831 ]
 	"bool remaproughness" [ false ]
-	"float roughness" [0.05]
+	"float roughness" [0.01]
 ```
 
 ### Coated Conductor
