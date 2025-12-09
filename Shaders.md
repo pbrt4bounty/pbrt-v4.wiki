@@ -14,7 +14,7 @@ MakeNamedMaterial "outball"
 
 ### Diffuse Transmission
 
-![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/transmission_base.png)
+![transmission_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/transmission_base.png)
 
 Shader code:
 ```lua
@@ -27,7 +27,7 @@ MakeNamedMaterial "test"
 
 ### Conductor
 
-![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
+![conductor_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
 
 Shader code:
 ```lua
@@ -38,9 +38,13 @@ MakeNamedMaterial "outball"
 	"float roughness" [0.01]
 ```
 
+Is possible to mapping the 'roughness' value with a float texture. Checkerboard is a good example to show the effect where, the value 1.0 is mapped as totally rough and 0.0 totally bright.
+
+[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png" width="1250"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png)
+
 ### Coated Conductor
 
-![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png)
+![coated_conductor_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png)
 
 Shader code:
 ``` lua
