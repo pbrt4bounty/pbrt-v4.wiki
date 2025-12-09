@@ -12,6 +12,19 @@ MakeNamedMaterial "outball"
 	"rgb reflectance" [ 0.8 0.8 0.8 ]
 ```
 
+### Diffuse Transmission
+
+![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/transmission_base.png)
+
+Shader code:
+```lua
+MakeNamedMaterial "test"
+	"string type" "diffusetransmission"
+	"float scale" [ 50.0 ]
+	"rgb reflectance" [ 0.0 0.0 0.0 ]
+	"rgb transmittance" [ 1.0 1.0 1.0 ]
+```
+
 ### Conductor
 
 ![base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
