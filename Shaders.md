@@ -28,20 +28,7 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Coated Conductor
 
-[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png" width="400"/>](../wiki/images/shaders/coated_conductor_base.png)
-
-Shader code:
-``` lua
-MakeNamedMaterial "outball"
-	"string type" "coatedconductor"
-	"integer maxdepth" [ 10 ]
-	"integer nsamples" [ 1 ]
-	"float thickness" [0.0001]
-	"bool remaproughness" [ false ]
-	"float interface.roughness" [0.01]
-	"rgb albedo" [ 0.603831 0.603837 0.603843 ]
-	"float conductor.roughness" [0.01]
-	"spectrum conductor.eta" [ "metal-Ag-eta" ]
-	"spectrum conductor.k" [ "metal-Ag-k" ]
-	"float g" [0.0]
-```
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png" width="400"/>](../wiki/images/shaders/coated_conductor_base.png) | Example in progress..|
+| :--- | :--- |
+| Some explanation here | Some explanation here |
+| `"string type" "coatedconductor"` <br>`"integer maxdepth" [ 10 ]` <br> `"integer nsamples" [ 1 ]` <br> `"float thickness" [0.0001]` <br>`"bool remaproughness" [ false ]` <br> `"float interface.roughness" [0.01]` <br>`"rgb albedo" [ 0.60383 0.60383 0.60384 ]` <br>`"float conductor.roughness" [0.01]` <br>`"spectrum conductor.eta" [ "metal-Ag-eta" ]` <br>`"spectrum conductor.k" [ "metal-Ag-k" ]` <br>`"float g" [0.0]` | Example in progress..|
