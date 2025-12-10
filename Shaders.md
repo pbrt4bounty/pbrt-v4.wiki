@@ -58,5 +58,5 @@ This material can be used with materials that use the representation described i
 
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/measured.png" width="400"/>](../wiki/images/shaders/measured.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/measured_file_list.png" width="160"/>](../wiki/images/shaders/measured_file_list.png) |
 | :--- | :--- |
-| The Blender plugin includes a variety of these ".bsdf" files,<br> plus an interface in the node to select them | Small explanation text and user-cases here |
+| The Blender plugin includes a variety of these ".bsdf" files. | We added an interface in the node to select the .bsdf file. |
 | `"string type" "measured"` <br> `"string filename" "some_file.bsdf"` | Example in progress.. |
