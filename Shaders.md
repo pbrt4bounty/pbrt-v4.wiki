@@ -11,7 +11,7 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Diffuse Transmission
 
-![transmission_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/transmission_base.png)
+[<img src="../images/shaders/transmission_base.png" width="400"/>](../images/shaders/transmission_base.png)
 
 Shader code:
 ```lua
@@ -24,14 +24,14 @@ MakeNamedMaterial "test"
 
 ### Conductor
 
-| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png) | [Work in progress](Work in progress)  |
-| :---        |    :---    |  :---       |
-| Small explanation text and user-cases here | Is possible to mapping the 'roughness' value with a float texture. Checkerboard is a good example to show the effect where, the value 1.0 is mapped as totally rough and 0.0 totally bright. | Small explanation text and user-cases here |
-| ``` MakeNamedMaterial "outball" "string type" "conductor" "rgb reflectance" [ 0.603843 0.603837 0.603831 ] "bool remaproughness" [ false ] "float roughness" [0.01] ``` | Example of shader code here | Example of shader code here    |
+| [<img src="../images/shaders/conductor_base.png" width="400"/>](../images/shaders/conductor_base.png) | [<img src="../images/shaders/conductor_textured_roughness.png" width="400"/>](../images/shaders/conductor_textured_roughness.png) | [<img src="../images/shaders/conductor_textured_reflectance.png" width="400"/>](../images/shaders/conductor_textured_reflectance.png) |
+| :--- | :--- | :--- |
+| Small explanation text and user-cases here | We can mapped the 'roughness' value with a float texture, like 'Checkerboard' where, the value 1.0 is mapped as totally rough and 0.0 totally bright. | Same case for the 'reflectance' value, using any 'spectrum' type texture |
+| `` MakeNamedMaterial "outball" "string type" "conductor" "rgb reflectance" [ 0.603843 0.603837 0.603831 ] "bool remaproughness" [ false ] "float roughness" [0.01] `` | Example of shader code here | Example of shader code here    |
 
 ### Coated Conductor
 
-![coated_conductor_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png)
+[<img src="../images/shaders/coated_conductor_base.png" width="400"/>](../images/shaders/coated_conductor_base.png)
 
 Shader code:
 ``` lua
