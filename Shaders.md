@@ -4,7 +4,7 @@ The scene used here is a modified version of the original 'Automotive paint shad
 ### Diffuse
 
 |[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) |
-| :---        | :---        | :---:          |
+| :---        | :---        | :---          |
 | Small explanation text and user-cases here  | Small explanation text and user-cases here | Small explanation text and user-cases here |
 | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ```   | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` |
 
