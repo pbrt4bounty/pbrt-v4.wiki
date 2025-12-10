@@ -24,20 +24,10 @@ MakeNamedMaterial "test"
 
 ### Conductor
 
-![conductor_base](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png)
-
-Shader code:
-```lua
-MakeNamedMaterial "outball"
-	"string type" "conductor"
-	"rgb reflectance" [ 0.603843 0.603837 0.603831 ]
-	"bool remaproughness" [ false ]
-	"float roughness" [0.01]
-```
-
-Is possible to mapping the 'roughness' value with a float texture. Checkerboard is a good example to show the effect where, the value 1.0 is mapped as totally rough and 0.0 totally bright.
-
-[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png" width="1250"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png)
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png) | [Work in progress](Work in progress)  |
+| :---        |    :---    |  :---       |
+| Small explanation text and user-cases here | Is possible to mapping the 'roughness' value with a float texture. Checkerboard is a good example to show the effect where, the value 1.0 is mapped as totally rough and 0.0 totally bright. | Small explanation text and user-cases here |
+| ``` MakeNamedMaterial "outball" "string type" "conductor" "rgb reflectance" [ 0.603843 0.603837 0.603831 ] "bool remaproughness" [ false ] "float roughness" [0.01] ``` | Example of shader code here | Example of shader code here    |
 
 ### Coated Conductor
 
