@@ -23,6 +23,7 @@ All PBRT materials are currently supported.
 Translate and implementing the material system using nodes is not a easy task. But anyway, it's a work in progress..
 
   - [x] [Diffuse](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#diffuse)
+  - [x] [Diffuse Transmission](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#diffuse-transmission)
   - [x] Coated Diffuse.
   - [x] [Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#conductor)
   - [x] [Coated Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#coated-conductor)
@@ -32,7 +33,6 @@ Translate and implementing the material system using nodes is not a easy task. B
   - [x] Hair.
   - [x] Measured.
   - [x] Mix.
-  - [x] Diffuse Transmission.
   - [x] Cook Torrance(Added by Intel OpenPGL implementation..).
 
 ### Textures:
