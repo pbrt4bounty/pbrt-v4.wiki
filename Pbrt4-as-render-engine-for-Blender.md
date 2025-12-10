@@ -31,8 +31,8 @@ Translate and implementing the material system using nodes is not a easy task. B
   - [x] Dielectric.
   - [x] Thin Dielectric.
   - [x] Hair.
-  - [x] Measured.
-  - [x] Mix.
+  - [x] [Measured](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#measured)
+  - [x] [Mix](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#mix)
   - [x] Cook Torrance(Added by Intel OpenPGL implementation..).
 
 ### Textures:
