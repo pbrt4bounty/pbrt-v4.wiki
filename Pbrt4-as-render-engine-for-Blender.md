@@ -24,7 +24,7 @@ Translate and implementing the material system using nodes is not a easy task. B
 
   - [x] [Diffuse](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#diffuse)
   - [x] [Diffuse Transmission](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#diffuse-transmission)
-  - [x] Coated Diffuse.
+  - [x] [Coated Diffuse](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#coated-diffuse)
   - [x] [Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#conductor)
   - [x] [Coated Conductor](https://github.com/pbrt4bounty/pbrt-v4/wiki/Shaders#coated-conductor)
   - [x] Subsurface.
