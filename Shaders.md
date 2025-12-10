@@ -44,11 +44,19 @@ This material model scattering due to a dielectric interface layer above, and a 
 | The shader basic where we model the appearance<br>with the parameter Reflectance due that 'eta' and 'k' <br>are configured as None. In addition, the value of the<br> Albedo value is ignored since it is controlled by the<br>parameter Thickness that also is set as 0. | Short explanation text and user-cases here |
 | `"string type" "coatedconductor"` <br>`"integer maxdepth" [ 10 ]` <br> `"integer nsamples" [ 1 ]` <br> `"float thickness" [0.0001]` <br>`"bool remaproughness" [ false ]` <br> `"float interface.roughness" [0.01]` <br>`"rgb albedo" [ 0.60383 0.60383 0.60384 ]` <br>`"float conductor.roughness" [0.01]` <br>`"spectrum conductor.eta" [ "metal-Ag-eta" ]` <br>`"spectrum conductor.k" [ "metal-Ag-k" ]` <br>`"float g" [0.0]` | Example in progress..|
 
+### Mix
+
+This material can be used to select between two materials using a texture or to blend between them. More<br> than two materials can be blended using "mix" materials that themselves blend between other "mix" materials
+
+|||
+|:---|:---|
+|||
+
 ### Measured
 
 This material can be used with materials that use the representation described in Dupuy and Jakob's paper<br> [An Adaptive Parameterization for Efficient Material Acquisition and Rendering](https://rgl.epfl.ch/publications/Dupuy2018Adaptive). <br>A wide variety of such materials are available in the [RGB Material Database](http://rgl.epfl.ch/materials/).
 
-| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/measured.png" width="400"/>](../wiki/images/shaders/measured.png) | Example in progress.. |
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/measured.png" width="400"/>](../wiki/images/shaders/measured.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/measured_file_list.png" width="160"/>](../wiki/images/shaders/measured_file_list.png) |
 | :--- | :--- |
 | The Blender plugin includes a variety of these ".bsdf" files,<br> plus an interface in the node to select them | Small explanation text and user-cases here |
 | `"string type" "measured"` <br> `"string filename" "some_file.bsdf"` | Example in progress.. |
