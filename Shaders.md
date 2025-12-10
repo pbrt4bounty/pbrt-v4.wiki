@@ -8,12 +8,6 @@ The scene used here is a modified version of the original 'Automotive paint shad
 | Small explanation text and user-cases here  | Small explanation text and user-cases here | Small explanation text and user-cases here |
 | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ```   | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` |
 
-Shader code:
-```lua
-MakeNamedMaterial "outball"
-	"string type" "diffuse"
-	"rgb reflectance" [ 0.8 0.8 0.8 ]
-```
 
 ### Diffuse Transmission
 
