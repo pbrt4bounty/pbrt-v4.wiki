@@ -3,7 +3,7 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Diffuse
 
-|[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) | [<img src="../images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) | [<img src="../wiki/images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) |
+|[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) | [<img src="../images/shaders/diffuse_base.png" width="400"/>](../wiki/images/shaders/diffuse_base.png) | [<img src="../images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) |
 | :---        | :---        | :---          |
 | Small explanation text and user-cases here  | Small explanation text and user-cases here | Small explanation text and user-cases here |
 | `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` | `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` | `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` |
