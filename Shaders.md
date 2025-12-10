@@ -10,6 +10,11 @@ This material models surfaces with ideal Lambertian reflection. In addition to a
 | Small explanation text and user-cases here  | Small explanation text and user-cases here |
 | `"string type" "diffuse"` <br> `"rgb reflectance" [ 0.8 0.8 0.8 ]` | Example in progress.. |
 
+### Coated Diffuse
+
+|||
+| :--- | :--- |
+
 
 ### Diffuse Transmission
 
