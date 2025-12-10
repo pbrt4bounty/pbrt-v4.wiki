@@ -3,6 +3,8 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Diffuse
 
+This material models surfaces with ideal Lambertian reflection. In addition to an optional bump or<br>normal map, it takes a single parameter that describes the surface's reflectance.
+
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](../wiki/images/shaders/diffuse_base.png) | Example in progress.. |
 | :--- | :--- |
 | Small explanation text and user-cases here  | Small explanation text and user-cases here |
@@ -18,9 +20,11 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Conductor
 
+This shader describes scattering from metals, where the index of refraction (eta) and the absorption coefficient (k)<br>affect the conductor's appearance. Alternatively, the average reflectance of the conductor can be specified; this<br>can be especially useful if a conductor's appearance has been described with an image texture map.
+
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_base.png" width="400"/>](../wiki/images/shaders/conductor_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_roughness.png" width="400"/>](../wiki/images/shaders/conductor_textured_roughness.png) |
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
-| Short explanation text and user-cases here                   | We can map the 'roughness' parameter with <br> any float texture, such as 'Checkerboard' <br> where, value 1.0 produces a completely rough <br> surface and 0.0 a completely shiny surface. |
+| The basic shader with the Index of Refraction (eta) <br>and the Absorption Coefficient (k) set as None so, <br>the appearance is defined with the Reflectance and<br>the Roughness parameters. | We can map the 'roughness' parameter with <br> any float texture, such as 'Checkerboard' <br> where, value 1.0 produces a completely rough <br> surface and 0.0 a completely shiny surface. |
 | `"string type" "conductor"` <br> `"rgb reflectance" [ 0.60384 0.60383 0.60383 ]` <br> `"bool remaproughness" [ false ]` <br> `"float roughness" [0.01] ` | Example code in progress..                                   |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/conductor_textured_reflectance.png" width="400"/>](../wiki/images/shaders/conductor_textured_reflectance.png) | Image example in progress..                                  |
 | We can map the 'reflectance' parameter, using any <br>'spectrum' type texture | Short explanation text and user-cases here                   |
@@ -30,5 +34,5 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/coated_conductor_base.png" width="400"/>](../wiki/images/shaders/coated_conductor_base.png) | Example in progress..|
 | :--- | :--- |
-| Short explanation text and user-cases here | Short explanation text and user-cases here |
+| This shader is useful both for modeling metals with<br>a glazing as well as metals with a tarnish layer. | Short explanation text and user-cases here |
 | `"string type" "coatedconductor"` <br>`"integer maxdepth" [ 10 ]` <br> `"integer nsamples" [ 1 ]` <br> `"float thickness" [0.0001]` <br>`"bool remaproughness" [ false ]` <br> `"float interface.roughness" [0.01]` <br>`"rgb albedo" [ 0.60383 0.60383 0.60384 ]` <br>`"float conductor.roughness" [0.01]` <br>`"spectrum conductor.eta" [ "metal-Ag-eta" ]` <br>`"spectrum conductor.k" [ "metal-Ag-k" ]` <br>`"float g" [0.0]` | Example in progress..|
