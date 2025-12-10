@@ -3,15 +3,17 @@ The scene used here is a modified version of the original 'Automotive paint shad
 
 ### Diffuse
 
-|[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png" width="400"/>](https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/diffuse_base.png) |
+|[<img src="../images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) | [<img src="../images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) | [<img src="../images/shaders/diffuse_base.png" width="400"/>](../images/shaders/diffuse_base.png) |
 | :---        | :---        | :---          |
 | Small explanation text and user-cases here  | Small explanation text and user-cases here | Small explanation text and user-cases here |
-| ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ```   | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` | ``` MakeNamedMaterial "outball" "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] ``` |
+| `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` | `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` | `` "string type" "diffuse" "rgb reflectance" [ 0.8 0.8 0.8 ] `` |
 
 
 ### Diffuse Transmission
 
-[<img src="../images/shaders/transmission_base.png" width="400"/>](../images/shaders/transmission_base.png)
+| [<img src="../images/shaders/transmission_base.png" width="400"/>](../images/shaders/transmission_base.png)| Empty | Empty |
+| :--- | :--- | :--- |
+| Some text here | More text here | More text here |
 
 Shader code:
 ```lua
@@ -27,7 +29,7 @@ MakeNamedMaterial "test"
 | [<img src="../images/shaders/conductor_base.png" width="400"/>](../images/shaders/conductor_base.png) | [<img src="../images/shaders/conductor_textured_roughness.png" width="400"/>](../images/shaders/conductor_textured_roughness.png) | [<img src="../images/shaders/conductor_textured_reflectance.png" width="400"/>](../images/shaders/conductor_textured_reflectance.png) |
 | :--- | :--- | :--- |
 | Small explanation text and user-cases here | We can mapped the 'roughness' value with a float texture, like 'Checkerboard' where, the value 1.0 is mapped as totally rough and 0.0 totally bright. | Same case for the 'reflectance' value, using any 'spectrum' type texture |
-| `` MakeNamedMaterial "outball" "string type" "conductor" "rgb reflectance" [ 0.603843 0.603837 0.603831 ] "bool remaproughness" [ false ] "float roughness" [0.01] `` | Example of shader code here | Example of shader code here    |
+| `` MakeNamedMaterial "outball" "string type" "conductor" "rgb reflectance" [ 0.603843 0.603837 0.603831 ] "bool remaproughness" [ false ] "float roughness" [0.01] `` | Example of shader code here | Example of shader code here |
 
 ### Coated Conductor
 
