@@ -18,6 +18,8 @@ This material models surfaces with ideal Lambertian reflection. In addition to a
 
 ### Diffuse Transmission
 
+This material models both diffuse reflection and transmission, taking an additional parameter to specify<br> the amount of transmission. (Note also that its default reflectance is different than that of "diffuse".)
+
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/transmission_base.png" width="400"/>](../wiki/images/shaders/transmission_base.png)| Example in progress.. |
 | :--- | :--- |
 | Short explanation text and user-cases here | Short explanation text and user-cases here |
