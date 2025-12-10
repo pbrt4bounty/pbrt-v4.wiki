@@ -14,6 +14,7 @@ This material models surfaces with ideal Lambertian reflection. In addition to a
 
 |||
 | :--- | :--- |
+|||
 
 
 ### Diffuse Transmission
@@ -48,12 +49,12 @@ This material model scattering due to a dielectric interface layer above, and a 
 
 ### Mix
 
-This material can be used to select between two materials using a texture or to blend between them. More<br> than two materials can be blended using "mix" materials that themselves blend between other "mix" materials
+This material can be used to select between two materials using a texture or to blend between them. More<br> than two materials can be blended using "mix" materials that themselves blend between other "mix" materials.
 
-|[<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/mix_base.png" width="400"/>](../wiki/images/shaders/mix_base.png)| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/mix_textured_amount.png" width="430"/>](../wiki/images/shaders/mix_textured_amount.png)|
-|:---|:---|
-|When not any or not valid material node is connected,<br> the plug-in creates a both 'diffuse' materials <br>using the color defined in the Mix node interface| We can map the 'Amount' parameter to a 'float' <br>texture although there are some limitations with <br>some complex textures and the Wavefront integrator.|
-|`"string type" "mix"` <br>`"string materials" ["One_15531" "Two_15661"]` <br>`"float amount" [ 0.5 ]`| Empty |
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/mix_base.png" width="400"/>](../wiki/images/shaders/mix_base.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/mix_textured_amount.png" width="430"/>](../wiki/images/shaders/mix_textured_amount.png) |
+| :---- | :---- |
+| When not any or not valid material node is connected,<br> the plug-in creates a both 'diffuse' materials <br>using the color defined in the Mix node interface. | We can map the 'Amount' parameter to a 'float' <br>texture although there are some limitations with <br>some complex textures and the Wavefront integrator. |
+| `"string type" "mix"` <br>`"string materials" ["One_15531" "Two_15661"]` <br>`"float amount" [ 0.5 ]` | Empty |
 
 ### Measured
 
