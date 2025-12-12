@@ -12,9 +12,12 @@ This material models surfaces with ideal Lambertian reflection. In addition to a
 
 ### Coated Diffuse
 
-|||
+The coated diffuse material dispersion model due to a dielectric interface, the top layer, and a diffuse layer of base.<br>The dispersion and absorption in the middle between the interface and the base layer can also be specified.<br>This shader model is a good match for the appearance of the surface of materials such as plastic and varnished wood.
+
+| Render example in progress | Render example in progress |
 | :--- | :--- |
-|||
+| Short explanation and user-cases here | Short explanation and user-cases here |
+| Example shader code here | Example shader code here |
 
 
 ### Diffuse Transmission
