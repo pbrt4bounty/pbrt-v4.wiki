@@ -56,7 +56,7 @@ This material can be used to select between two materials using a texture or to 
 | When not any or not valid material node is connected,<br> the plug-in creates a both 'diffuse' materials <br>using the color defined in the Mix node interface. | We can map the 'Amount' parameter to a 'float' <br>texture although there are some limitations with <br>some complex textures and the Wavefront integrator. |
 | `"string type" "mix"` <br>`"string materials" ["One_15531" "Two_15661"]` <br>`"float amount" [ 0.5 ]` | `"string type" "mix"` <br>`"string materials" ["One_15531" "Two_15661"]` <br>`"texture amount" "Tex_checker_97252_scale"`|
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/shaders/mix_textured_amount_imagemap.png" width="400"/>](../wiki/images/shaders/mix_textured_amount_imagemap.png)||
-| Another example of using a texture for the parameter<br> 'Amount', in this case, with a 'Imagemap' that<br> can be managed by the `Wavefront` integrator||
+| Another example of using a texture for the parameter<br> `Amount`, in this case, with a `Imagemap` that<br> can be managed by the `Wavefront` integrator||
 
 ### Measured
 
