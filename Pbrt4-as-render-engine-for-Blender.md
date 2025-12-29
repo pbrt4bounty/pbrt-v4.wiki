@@ -47,6 +47,8 @@ Translate and implementing the material system using nodes is not a easy task. B
   - [x] Checkerboard
   - [x] Bilerp
   - [x] Ptex
+  - [x] Constant
+  - [x] Scale
 
 ### Lights:
 Blender native light types supported. Some ones are translated to the PBRT-v4 types
