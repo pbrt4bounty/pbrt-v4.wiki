@@ -25,3 +25,7 @@ Some other's in the radar..
 I want to reflect the entire process of loading the scenes into Blender and adapting the materials and lights until I get a acceptable render, using the result obtained with Cycles as a reference.
 
 **Clarification**: this is not a comparison between the capabilities of the 2 render engines since Cycles is a professional engine, tested in several projects
+
+### Process for '4004 Moore Lane'
+
+[Steps and issues](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane)
