@@ -5,4 +5,8 @@ Because Blender is a great free and open-source project. The purpose of this int
 
 [Current state](https://github.com/pbrt4bounty/pbrt-v4/wiki/Pbrt4-as-render-engine-for-Blender)
 
+To reflect the current state on the Blender plug-in implementation
+
 [User cases demo](https://github.com/pbrt4bounty/pbrt-v4/wiki/Challenges)
+
+To show some uses of pbrt and the Blender plug-in, managing a few professional assets
