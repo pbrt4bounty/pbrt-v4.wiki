@@ -4,3 +4,5 @@
 Because Blender is a great free and open-source project. The purpose of this integration is to make it easier to create scenes, define materials, and render them easily with pbrt. Although there is no defined roadmap, this is a list of the things I would like to implement and their current status. I follow Blender development closely, so this integration is compatible with the latest version of Blender and also nightly builds.
 
 [Current state](https://github.com/pbrt4bounty/pbrt-v4/wiki/Pbrt4-as-render-engine-for-Blender)
+
+[User cases demo](https://github.com/pbrt4bounty/pbrt-v4/wiki/Challenges)
