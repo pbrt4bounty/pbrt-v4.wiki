@@ -7,6 +7,7 @@ What I'm using..
 Software:
 
   - the latest Blender 'main' branch code, daily compiled by myself(currently, 5.1 alpha).
+  - the 'pbrt4blender' branch of this fork
   - my Pbrt4 for Blender plugin implementation
 
 Scenes:
