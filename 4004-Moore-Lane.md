@@ -16,19 +16,12 @@ Render settings are, GPU Volume Path Integrator with 128 pixel samples
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningRoom_03_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningRoom_03_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningToKitchen_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningToKitchen_0001.png) |
 | Same light issue to solve with the 'Is Visible' option | Same light issue to solve with the 'Is Visible' option |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_droneFront_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_droneFront_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_entryNumbers_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_entryNumbers_0001.png) |
-| |                                                              |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_exteriorDrive_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_exteriorDrive_0001.png) |
-|                                                              |  |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenCounter_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenCounter_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenCounterBook_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenCounterBook_0001.png) |
-|||
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_livingRoom_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_livingRoom_01_0001.png) |
-|||
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_livingRoomFireplace_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_livingRoomFireplace_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_outFromZenGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_outFromZenGarden_0001.png) |
-|||
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYard_fromWoods_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYard_fromWoods_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYardCenter_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYardCenter_0001.png) |
-|||
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYardExterior_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYardExterior_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioExterior_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioExterior_01_0001.png) |
-|||
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioWorkspace_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioWorkspace_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001.png) |
 
 
@@ -36,6 +29,11 @@ Render settings are, GPU Volume Path Integrator with 128 pixel samples
 
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningRoom_01_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningRoom_01_0001_fix.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png) |
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001_fix.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001_fix.png) |
 | One of the first issues fixed is the visibility of the<br/> area's light geometry which affects multiple renders. |                                                              |
+
+### Recap
+
+The first impression is that the results, both in geometry and lights in general, are quite good, with few errors, easy to solve. Partly thanks to Blender's USD importer, which does a great job, and also, the efficiency of the Pbrt4blender plugin.
 
 (Work in progress..)
