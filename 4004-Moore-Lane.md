@@ -34,7 +34,7 @@ Render settings are, GPU Volume Path Integrator with 128 pixel samples
 
 ### Solving issues
 
-| <img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningRoom_01_0001_fix.png" width="400"/> | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png) |
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningRoom_01_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningRoom_01_0001_fix.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001_fix.png) |
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
 | One of the first issues fixed is the visibility of the<br/> area's light geometry which affects multiple renders. |                                                              |
 
