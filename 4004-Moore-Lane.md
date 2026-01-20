@@ -14,10 +14,22 @@ Render settings are, GPU Volume Path Integrator with 128 pixel samples
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
 | In the upper left corner, the area light geometry is visible<br> in the render so, we need to set 'Is Visible' value to false |                                                              |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningRoom_03_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningRoom_03_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_diningToKitchen_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_diningToKitchen_0001.png) |
-| In this shot, we have the same light issue with the<br/> particularity that we want to show the roof area<br/> lights geometry but not the ones from the right wall.<br/> To solve, we need to manually set the 'Is Visible' option |                                                              |
+| Same light issue to solve with the 'Is Visible' option | Same light issue to solve with the 'Is Visible' option |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_droneFront_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_droneFront_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_entryNumbers_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_entryNumbers_0001.png) |
-| Some tree instances are rotated 90º. <br>This don't happen in Cycles so, we need to<br> look in the position of the instance base object. |                                                              |
+| |                                                              |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_entryToKitchen_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_exteriorDrive_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_exteriorDrive_0001.png) |
-|                                                              | For the leaves, the scene uses a simple textured plane.<br/> This will be fixed when we set up an alpha texture,<br/> in addition to fixing the rotation of the tree instance. |
+|                                                              |  |
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenCounter_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenCounter_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenCounterBook_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenCounterBook_0001.png) |
+|||
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_kitchenHerbGarden_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_livingRoom_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_livingRoom_01_0001.png) |
+|||
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_livingRoomFireplace_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_livingRoomFireplace_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_outFromZenGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_outFromZenGarden_0001.png) |
+|||
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYard_fromWoods_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYard_fromWoods_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYardCenter_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYardCenter_0001.png) |
+|||
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_rearYardExterior_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_rearYardExterior_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioExterior_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioExterior_01_0001.png) |
+|||
+| [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioWorkspace_01_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioWorkspace_01_0001.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001.png" width="400"/>](../wiki/images/challenges/4004moorelane/cam_studioZenGarden_0001.png) |
+
 
 (Work in progress..)
