@@ -28,4 +28,9 @@ I want to reflect the entire process of loading the scenes into Blender and adap
 
 ### Process for '4004 Moore Lane'
 
-[Steps and issues](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane)
+[First steps](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane)
+
+  - Import the USD scene into Blender
+  - Launch the first pbrt render 'as is'
+  - Solve a few light issues
+
