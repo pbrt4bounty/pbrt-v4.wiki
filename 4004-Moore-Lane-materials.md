@@ -7,6 +7,6 @@ Or at least, that's what we will try in the following steps.
 
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/mats_reply_0.png" width="500"/>](../wiki/images/challenges/4004moorelane/sun_1.2_millions.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/mats_reply_1.png" width="500"/>](../wiki/images/challenges/4004moorelane/sun_1.0.png) |
 |:----|:----|
-| Basic material created by Blender when importing USD's files.<br> A 'Principled' node with an image texture in the diffuse port | The shader converter is packaged in a Blender Operator,<br> placed in the Material UI panel as a simple button |
+| Basic material created by Blender when importing USD's.<br> A 'Principled' node with an image texture in the diffuse port | The shader converter is packaged in a Blender Operator,<br> placed in the Material UI panel as a simple button |
 
 (Work in progress..)
