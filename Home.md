@@ -11,4 +11,10 @@ To reflect the current state on the Blender plug-in implementation
 
 To show some uses of pbrt and the Blender plug-in, managing a few professional assets
 
-Room in Blender chat to talk, discuss or talk about this plug-in [Blender chat](https://chat.blender.org/#/room/#pbrt4blender:blender.org)
+
+### Contact
+
+If you are interested in this project, you can contact me in two different ways:
+Sending a message to any of this emails: thebountyrenderer@gmail.com or pbrt4bounty@gmail.com
+You can also join in the Blender chat channel if you prefer to talk more dynamically with the developer.
+Room in Blender chat to talk, discuss or ask about this plug-in [Blender chat](https://chat.blender.org/#/room/#pbrt4blender:blender.org)
