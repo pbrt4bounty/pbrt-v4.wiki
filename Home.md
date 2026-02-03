@@ -10,3 +10,5 @@ To reflect the current state on the Blender plug-in implementation
 [User cases demo](https://github.com/pbrt4bounty/pbrt-v4/wiki/Challenges)
 
 To show some uses of pbrt and the Blender plug-in, managing a few professional assets
+
+Room in Blender chat to talk, discuss or talk about this plug-in [Blender chat](https://chat.blender.org/#/room/#pbrt4blender:blender.org)
