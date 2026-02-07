@@ -1,4 +1,4 @@
-### Let's talk about materials now..
+### Let's talk about materials..
 
 The Pbrt plugin for Blender includes the ability to convert some of the standard Blender materials to the pbrt format.
 Especially materials that are created by importing .usda, .gltf, .fbx or .abc files that basically use the Principled shader.
