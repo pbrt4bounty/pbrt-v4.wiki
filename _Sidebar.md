@@ -7,5 +7,6 @@
 * 4004 Moore Lane
   * [First steps](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane)
   * [Materials](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane-materials)
+* Jungle Ruins(WIP)
 
 [Gallery](https://github.com/pbrt4bounty/pbrt-v4/wiki/Gallery)
