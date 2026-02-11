@@ -1,0 +1,5 @@
+### Current state of the Open Path Guiding implementation in the Blender add-on
+
+The implementation of the interface with the options for the new integrator's, **Path Guiding** and **Volume Path Guiding** is complete although the logic for activating or deactivating some parameters may contain errors, as does the interface for the Volume Scattering Probability Guiding integrator. In this case, I have used the author's comments in the README.md file of the repository as a guide.
+
+(Work in progress..)
