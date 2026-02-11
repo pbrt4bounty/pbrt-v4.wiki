@@ -1,4 +1,4 @@
-### Let's talk about materials now..
+### Let's talk about materials..
 
 The Pbrt plugin for Blender includes the ability to convert some of the standard Blender materials to the pbrt format.
 Especially materials that are created by importing .usda, .gltf, .fbx or .abc files that basically use the Principled shader.
@@ -25,5 +25,3 @@ For now, this tool only checks connections for diffuse, roughness, alpha, and bu
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_rearYardCenter_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_rearYardCenter_0002.png)  | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_rearYardExterior_01_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_rearYardExterior_01_0002.png) |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_rearYard_fromWoods_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_rearYard_fromWoods_0002.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_studioExterior_01_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_studioExterior_01_0002.png) |
 | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_studioWorkspace_01_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_studioWorkspace_01_0002.png) | [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/4004moorelane/materials/03_cam_studioZenGarden_0002.png" width="500"/>](../wiki/images/challenges/4004moorelane/materials/03_cam_studioZenGarden_0002.png) |
-
-(Work in progress..)

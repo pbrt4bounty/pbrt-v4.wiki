@@ -54,4 +54,4 @@ Some statistics:
     - 2 minutes 39 seconds to import the files to pbrt
     - 6 seconds of render time, for 1440 x 810, 128 samples per pixel
 
-(Work in progress..)
+[Going to Materials now..](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane-materials)
