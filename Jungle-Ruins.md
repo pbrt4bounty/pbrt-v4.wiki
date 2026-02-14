@@ -11,6 +11,7 @@ Here are some numbers after the first few steps:
   - to get an idea of the number of instances:
     - each instance needs 4 lines of text: AttributeBegin, Transform, ObjecInstance and AttributeEnd
     - that means the scene contains around 4 million instances
+
 [<img src="https://github.com/pbrt4bounty/pbrt-v4/wiki/images/challenges/jungleruins/first_render_no_mats_0.png"/>](../wiki/images/challenges/jungleruins/first_render_no_mats_0.png)
 
 (WIP...)
