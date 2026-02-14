@@ -18,7 +18,7 @@ Scenes:
 
 Some other's in the radar..
 
-[OpenPbr Shader Playground](https://dpel.aswf.io/openpbr-shader-playground/)
+[OpenPbr Shader Playground](https://dpel.aswf.io/openpbr-shader-playground/) Des-estimated for now due this [issue](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/issues/15)
 
 [ALab](https://dpel.aswf.io/alab/)
 
@@ -37,5 +37,6 @@ I want to reflect the entire process of loading the scenes into Blender and adap
 [Materials process](https://github.com/pbrt4bounty/pbrt-v4/wiki/4004-Moore-Lane-materials)
 
   - Materials convert utility
-  - (WIP)
+  - First render after convert materials
+  - (WIP..)
 
