@@ -1,7 +1,8 @@
 ### Summary and first conclusions
 
-After the experience with this scene, these are the first sensations.
-The results confirm that although the addon is not finished, it already allows us to work with complex scenes from Blender.
+My first sensations after the experience with this scene.
+
+The results confirm that, although the addon is not yet finished, it allows us to easily handle complex scenes in Blender.
 With just a few steps, we get renders of acceptable quality.
  - All geometry is exported correctly, without any problems.
  - the lights only need adjustments in some very specific cases.
