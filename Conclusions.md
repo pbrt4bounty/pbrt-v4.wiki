@@ -4,7 +4,7 @@ My first sensations after the experience with this scene.
 
 The results confirm that, although the addon is not yet finished, it allows us to easily handle complex scenes in Blender.
 With just a few steps, we get renders of acceptable quality.
- - All geometry is exported correctly, without any problems.
+ - all geometry is exported correctly, without any problems.
  - the lights only need adjustments in some very specific cases.
  - materials are converted from Blender nodes, with a few clicks.
 
